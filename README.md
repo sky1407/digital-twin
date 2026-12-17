@@ -4,7 +4,7 @@ An AI chat that answers recruiters' questions about me, grounded only in my CV.
 
 ## Features
 
-- Streams answers from **Gemini** with automatic failover to **Groq** (model fallback list, retries on 404/429/5xx, 25 s timeout).
+- Streams answers from **Groq** with automatic failover to **Gemini** (model fallback list, retries on 404/429/5xx, 25 s timeout).
 - Answers only from a curated profile (`src/lib/twin/profile.ts`); unknown facts are declined with a pointer to email.
 - Prompt rules against off-topic tasks and prompt injection; no phone number is ever shared.
 - Request validation with Zod (role whitelist, message length and history caps).

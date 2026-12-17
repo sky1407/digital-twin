@@ -29,11 +29,11 @@ export async function streamChat(
 ): Promise<{ stream: ReadableStream<string>; provider: string }> {
   const { value, provider } = await withFallback<ReadableStream<string>>(
     [
-      { provider: "Gemini", run: () => streamGemini(systemInstruction, history, signal) },
       ...compatibleProviders().map((config) => ({
         provider: config.label,
         run: () => streamCompatible(config, systemInstruction, history, signal),
       })),
+      { provider: "Gemini", run: () => streamGemini(systemInstruction, history, signal) },
     ],
     signal,
   );

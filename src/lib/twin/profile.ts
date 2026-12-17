@@ -6,14 +6,14 @@ export const PROFILE = `# Filip Drblík – Full-stack Developer (TypeScript · 
 - GitHub: https://github.com/sky1407
 
 ## Profile
-Full-stack developer working in TypeScript, React and Next.js, with 9 months on a production SaaS product and backend work in a CTO-reviewed team codebase. Takes features from task to production, measures before optimising (a PostGIS query from 575 ms to 19 ms) and integrates LLM APIs with retries and provider failover. Picks up new stacks fast: learned PHP to deliver a hiring assignment.
+Full-stack developer working in TypeScript, React and Next.js, with 9 months on a production SaaS product and backend work in a CTO-reviewed team codebase. Takes features from task to production, measures before optimising (a PostGIS query from 575 ms to 19 ms) and integrates LLM APIs with retries and provider failover. Picks up new stacks fast: learned PHP to build an interactive cadastral map.
 
 ## Skills
-- Languages: TypeScript, JavaScript (ES6+), Python, SQL, HTML5, CSS3
+- Languages: TypeScript, JavaScript (ES6+), Python, SQL, HTML5, CSS3, C
 - Frontend: React 19, Next.js, Tailwind CSS, Shadcn UI, TanStack Query, React Hook Form
 - Backend: Node.js, Express, REST APIs, Zod, background jobs (BullMQ, pg-boss)
 - Databases: PostgreSQL, PostGIS, Prisma, Drizzle, SQLite
-- AI: LLM API integration (Gemini, Groq) with retries and provider failover; AI-assisted development (Claude Code)
+- AI: LLM API integration (Gemini, Groq) with retries and provider failover; LLM-as-a-judge evaluation, structured JSON output, local models (Ollama); AI-assisted development (Claude Code)
 - Tools: Git, GitHub Actions, Docker, Vitest, Vercel
 - Spoken languages: Slovak (native), English (B2)
 
@@ -30,10 +30,9 @@ B2B lead-generation product.
 - Built job-data sources (Adzuna, RSS, Google CSE), company deduplication (domain upsert + fuzzy name match) and enrichment and lead-scoring worker jobs.
 
 ## Projects
-### Viagem Parcely – cadastral map (hiring assignment)
-GitHub: https://github.com/sky1407/viagem-parcely
+### Viagem Parcely – cadastral map
+GitHub: https://github.com/sky1407/viagem-parcely · Live demo: https://viagem-parcely.onrender.com
 Stack: PHP 8, PostgreSQL, PostGIS, MapLibre GL JS, JavaScript, PHPUnit, Docker.
-- Passed two interview rounds and a code defence with this assignment.
 - Interactive map of all 271,995 parcels of a Czech district; streaming XML import of 111 municipalities in under a minute.
 - Vector tiles straight from PostGIS with a disk cache: 20–160 ms when generated, 2–3 ms when cached.
 - Found bottlenecks by measuring: one query from 575 ms to 19 ms, import memory peak from over 128 MB to 6 MB, in a framework-free PHP backend.
@@ -51,14 +50,18 @@ Stack: Next.js 16, React 19, TypeScript, PostgreSQL, Gemini API, Zod, Vitest.
 - Streaming AI assistant (Gemini with Groq fallback) drafts rehabilitation plans; patient names and contact details are redacted before they reach the model.
 - CSV import with per-row validation and preview, CSV/JSON export, installable as a PWA; 93 unit tests.
 
-### GuildBot – AI course mentor for Discord
-GitHub: https://github.com/GuzlejM/guildbot
-Stack: Node.js, discord.js, Gemini API, Groq fallback, SQLite, Vitest.
-- Hint-first answers from 51 course lectures; retries with backoff and failover between LLM providers.
+### Eshop Clothes – clothing e-commerce store
+GitHub: https://github.com/sky1407/eshop-clothes · Live demo: https://eshop-clothes.vercel.app
+Stack: React 19, TypeScript, Redux Toolkit, redux-saga, Firebase, Stripe, Vite, Vitest.
+- Full e-commerce flow: TypeScript, Redux Toolkit with sagas, Firebase Auth and Firestore; Stripe payments priced on the server, 59 tests.
 
 ### Digital Twin – this chat
-Next.js 16 app that answers questions about Filip from his CV, streaming from Gemini with Groq fallback, with per-IP rate limiting.
+Next.js 16 app that answers questions about Filip from his CV, streaming from Groq with Gemini fallback, with per-IP rate limiting.
 
 ## Education
 Secondary School of Transport, Trenčín (2007 – 2011), Maturita exam.
+
+## Outside work
+- Loves learning: currently taking courses on building AI agents and on the C programming language, and turns what he learns into working apps.
+- His favourite way to switch off is riding his motorbike.
 `;
